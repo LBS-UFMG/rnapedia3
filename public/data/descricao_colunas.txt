@@ -1,0 +1,29 @@
+Descrição das colunas do arquivo de saída:
+
+Pronab ID
+dG Pronab (Kcal/mol)
+Kd Pronab (nM)
+Tipo de RNA
+PDBbind v.2020
+All-atoms ASA Proteína
+All-atoms ASA RNA
+All-atoms ASA Complexo
+Delta ASA All-atoms
+BSA All-atoms
+Non-polar ASA Proteína
+Non-polar ASA RNA
+Non-polar ASA Complexo
+Delta ASA Non-polar
+BSA Non-polar
+All polar ASA Proteína
+All polar ASA RNA
+All polar ASA Complexo
+Delta ASA All polar
+BSA All polar
+Descrição
+Método de Resolução
+Data de Publicação
+Resolução
+Notation
+Delta G
+Cadeias

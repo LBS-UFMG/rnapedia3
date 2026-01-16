@@ -1,0 +1,34 @@
+CRITICAL - 2025-03-18 18:05:49 --> ErrorException: fopen(./data/structures/1A4T_B_A/1A4T_B_A_contacts.csv): Failed to open stream: No such file or directory
+[Method: GET, Route: entry/1A4T_B_A]
+in APPPATH/Controllers/Home.php on line 179.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Home.php(179): fopen()
+ 3 APPPATH/Controllers/Home.php(212): App\Controllers\Home->getContacts()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->entry()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-03-18 21:34:32 --> ErrorException: fopen(./data/structures/1A4T_B_A/1A4T_B_A_contacts.csv): Failed to open stream: No such file or directory
+[Method: GET, Route: entry/1A4T_B_A]
+in APPPATH/Controllers/Home.php on line 179.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Home.php(179): fopen()
+ 3 APPPATH/Controllers/Home.php(212): App\Controllers\Home->getContacts()
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->entry()
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2025-03-18 21:56:37 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "${celulas[0]}"
+[Method: GET, Route: entry/$%7Bcelulas%5B0%5D%7D]
+in SYSTEMPATH/Router/Router.php on line 739.
+ 1 SYSTEMPATH/Router/Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars()
+ 2 SYSTEMPATH/CodeIgniter.php(832): CodeIgniter\Router\Router->handle()
+ 3 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb()

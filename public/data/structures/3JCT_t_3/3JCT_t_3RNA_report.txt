@@ -1,0 +1,150 @@
+================================================================================
+Structure: 3JCT_t_3
+================================================================================
+
+>>> Source: DSSR (summary – dssr_log.txt)
+--------------------------------------------------------------------------------
+
+Processing file 'input_dssr.pdb'
+    total number of nucleotides: 158
+    total number of amino acids: 287
+[w] arginine [t.ARG74] -- NH1/NH2 naming swapped
+[w] arginine [t.ARG77] -- NH1/NH2 naming swapped
+[w] arginine [t.ARG130] -- NH1/NH2 naming swapped
+    total number of base pairs: 41
+    total number of helices: 4
+    total number of stems: 6
+    total number of isolated WC/wobble pairs: 2
+    total number of multiplets: 3
+    total number of atom-base capping interactions: 4
+    total number of splayed-apart dinucleotides: 31
+                        consolidated into units: 18
+    total number of hairpin loops: 5
+    total number of bulges: 1
+    total number of internal loops: 1
+    total number of junctions: 2
+    total number of non-loop single-stranded segments: 3
+    total number of kissing loops: 1
+    total number of A-minor (types I and II) motifs: 1
+    total number of eXtended A-minor (type X) motifs: 2
+
+Time used: 00:00:00:03
+
+>>> Source: DSSR (detailed summary – resumo_dssr_detalhado.txt)
+--------------------------------------------------------------------------------
+============================================================
+Análise da Amostra: 3JCT_t_2
+============================================================
+
+--- RESUMO GERAL ---
+Pares de bases: 41 | Hélices: 4 | Stems: 6
+
+--- NUCLEOTÍDEOS PRESENTES ---
+Total de nucleotídeos: 158
+Contagem por tipo:
+  - A: 41
+  - C: 36
+  - G: 37
+  - U: 44
+
+--- CLASSIFICAÇÃO DAS INTERAÇÕES (LEONTIS-WESTHOF) ---
+Contagem de pares por classificação LW:
+  - cHH: 1
+  - cHW: 1
+  - cSW: 1
+  - cW.: 1
+  - cWW: 28
+  - tHH: 1
+  - tHS: 2
+  - tSH: 3
+  - tSS: 1
+  - tW.: 1
+  - tWW: 1
+
+--- RESUMO DE HAIRPINS ---
+Total de hairpins encontrados: 5
+  1. Sequência: 2.C47,2.A48,2.G49,2.C50,2.G51,2.A52,2.A53,2.A54,2.U55,2.G56
+  2. Sequência: 2.C50,2.G51,2.A52,2.A53,2.A54,2.U55,2.G56,2.C57,2.G58,2.A59,2.U60,2.A61,2.C62,2.G63,2.U64,2.A65,2.A66,2.U67,2.G68,2.U69,2.G70,2.A71,2.A72,2.U73,2.U74,2.G75
+  3. Sequência: 2.U69,2.G70,2.A71,2.A72,2.U73,2.U74,2.G75,2.C76,2.A77,2.G78,2.A79,2.A80,2.U81,2.U82,2.C83,2.C84,2.G85,2.U86,2.G87,2.A88,2.A89
+  4. Sequência: 2.C108,2.A109,2.C110,2.A111,2.U112,2.U113,2.G114
+  5. Sequência: 2.G124,2.U125,2.A126,2.U127,2.U128,2.C129
+
+--- RESUMO DE BULGES ---
+Total de bulges encontrados: 1
+  1. Sequência: 2.G68,2.U69,2.A89,2.U90,2.C91
+
+--- RESUMO DE ILOOPS ---
+Total de iloops encontrados: 1
+  1. Sequência: 2.U64,2.A65,2.A66,2.U93,2.C94,2.G95,2.A96
+
+--- RESUMO DE JUNCTIONS ---
+Total de junctions encontrados: 2
+  1. Sequência: 2.A44,2.C45,2.G58,2.A59,2.U60,2.A61,2.C62,2.G63,2.U64,2.A96,2.A97,2.U98,2.C99,2.U100
+  2. Sequência: 2.C47,2.A48,2.G49,2.C76,2.A77,2.G78,2.A79,2.A80,2.U81,2.U82,2.C83,2.C84,2.G85,2.U86,2.G87,2.A88,2.A89,2.U69,2.G70,2.A71,2.A72,2.U73,2.U74,2.G75,2.C50,2.G51,2.A52,2.A53,2.A54,2.U55,2.G56
+
+>>> Source: DSSR (secondary structure – dssr-2ndstrs.dbn)
+--------------------------------------------------------------------------------
+>dssr-2ndstrs.ct
+AAACUUUCAACAACGGAUCUCUUGGUUCUCGCAUCGAUGAAGAACGCAGCGAAAUGCGAUACGUAAUGUGAAUUGCAGAAUUCCGUGAAUCAUCGAAUCUUUGAACGCACAUUGCGCCCCUUGGUAUUCCAGGGGGCAUGCCUGUUUGAGCGUCAUUU
+.........................................((((((.[[.....))).....(.((((.....]]............).)))..)...)))....((.....))(((((((((....))))))))).....................
+
+>>> Source: RNAfold (energy and secondary structure – energy_details.txt)
+--------------------------------------------------------------------------------
+External loop                           :   -20
+Interior loop (  3,153) AU; (  4,152) CG:  -220
+Interior loop (  4,152) CG; (  6,150) UG:   100
+Interior loop (  6,150) UG; (  7,149) UA:   -60
+Interior loop (  7,149) UA; (  8,148) CG:  -240
+Interior loop (  8,148) CG; (  9,147) AU:  -210
+Interior loop (  9,147) AU; ( 10,146) AU:   -90
+Interior loop ( 10,146) AU; ( 11,144) CG:   160
+Interior loop ( 11,144) CG; ( 12,143) AU:  -210
+Interior loop ( 15, 28) GC; ( 16, 27) GU:  -150
+Interior loop ( 16, 27) GU; ( 17, 26) AU:  -130
+Interior loop ( 17, 26) AU; ( 18, 25) UG:  -140
+Interior loop ( 18, 25) UG; ( 19, 24) CG:  -150
+Hairpin  loop ( 19, 24) CG              :   350
+Interior loop ( 29, 59) UA; ( 30, 58) CG:  -240
+Interior loop ( 30, 58) CG; ( 31, 57) GC:  -240
+Interior loop ( 31, 57) GC; ( 32, 56) CG:  -340
+Interior loop ( 32, 56) CG; ( 33, 55) AU:  -210
+Interior loop ( 33, 55) AU; ( 34, 52) UA:   380
+Interior loop ( 34, 52) UA; ( 35, 51) CG:  -240
+Interior loop ( 35, 51) CG; ( 36, 50) GC:  -240
+Interior loop ( 36, 50) GC; ( 38, 48) UA:   120
+Interior loop ( 38, 48) UA; ( 39, 47) GC:  -210
+Hairpin  loop ( 39, 47) GC              :   470
+Interior loop ( 63,115) GC; ( 64,114) UG:  -250
+Interior loop ( 64,114) UG; ( 65,113) AU:  -100
+Interior loop ( 65,113) AU; ( 66,112) AU:   -90
+Interior loop ( 66,112) AU; ( 67,111) UA:  -110
+Interior loop ( 67,111) UA; ( 68,110) GC:  -210
+Interior loop ( 68,110) GC; ( 69,109) UA:  -220
+Interior loop ( 69,109) UA; ( 70,108) GC:  -210
+Interior loop ( 70,108) GC; ( 73,105) UA:    50
+Interior loop ( 73,105) UA; ( 74,104) UA:   -90
+Interior loop ( 74,104) UA; ( 76,103) CG:   140
+Interior loop ( 76,103) CG; ( 77,102) AU:  -210
+Interior loop ( 77,102) AU; ( 78,101) GU:   -60
+Interior loop ( 78,101) GU; ( 79,100) AU:  -130
+Interior loop ( 79,100) AU; ( 80, 98) AU:   290
+Interior loop ( 80, 98) AU; ( 81, 97) UA:  -110
+Interior loop ( 81, 97) UA; ( 82, 96) UA:   -90
+Interior loop ( 82, 96) UA; ( 83, 95) CG:  -240
+Interior loop ( 83, 95) CG; ( 85, 93) GU:   170
+Interior loop ( 85, 93) GU; ( 86, 92) UA:  -140
+Interior loop ( 86, 92) UA; ( 87, 91) GC:  -210
+Hairpin  loop ( 87, 91) GC              :   540
+Interior loop (116,137) GC; (117,136) CG:  -340
+Interior loop (117,136) CG; (118,135) CG:  -330
+Interior loop (118,135) CG; (119,134) CG:  -330
+Interior loop (119,134) CG; (120,133) CG:  -330
+Interior loop (120,133) CG; (121,132) UG:  -210
+Interior loop (121,132) UG; (122,131) UA:   -60
+Interior loop (122,131) UA; (123,130) GC:  -210
+Interior loop (123,130) GC; (124,129) GC:  -330
+Hairpin  loop (124,129) GC              :   400
+Multi    loop ( 12,143) AU              :   -40
+AAACUUUCAACAACGGAUCUCUUGGUUCUCGCAUCGAUGAAGAACGCAGCGAAAUGCGAUACGUAAUGUGAAUUGCAGAAUUCCGUGAAUCAUCGAAUCUUUGAACGCACAUUGCGCCCCUUGGUAUUCCAGGGGGCAUGCCUGUUUGAGCGUCAUUU
+..((.(((((((..(((((....)))))((((((((.((.......)).)))..)))))...((((((((..((.((((((((.(((...))).)))).))))))..))))))))(((((((((....))))))))).....)).))))).))..... (-48.20)
+

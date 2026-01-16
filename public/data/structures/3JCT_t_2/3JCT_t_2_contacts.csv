@@ -1,0 +1,10 @@
+Chain1,Res1,ResName1,Atom1,Chain2,Res2,ResName2,Atom2,Distance,Type
+t,54,K,CB,2,157,u,C5,4.22,HY
+t,54,K,CG,2,157,u,C5,3.95,HY
+t,54,K,CD,2,157,u,C5,4.07,HY
+t,55,F,N,2,157,u,O4,3.46,HB
+t,57,R,NE,2,157,u,N3,3.78,HB
+t,57,R,NH1,2,157,u,OP1,3.02,HB
+t,57,R,NH2,2,157,u,OP1,3.27,HB
+t,57,R,NH2,2,157,u,O2,3.9,HB
+t,57,R,NH2,2,157,u,N3,3.79,HB
